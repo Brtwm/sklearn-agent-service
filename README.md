@@ -4,6 +4,8 @@
 
 Примеры вопросов: «Как Lasso зануляет коэффициенты?», «Чем precision отличается от recall?», `How do I access a fitted transformer through Pipeline.named_steps?`
 
+**Оценка на 15 вопросах.** [Сравнение агента с базовым RAG](notebooks/agent_eval_runs/noreason-v2/comparison.md) содержит результаты по релевантности, опоре на источники, многошаговым задачам и времени ответа, а также ограничения эксперимента.
+
 ## Related project
 
 This service extends the [scikit-learn RAG baseline](https://github.com/Brtwm/sklearn-rag-service) with LangGraph orchestration, documentation search and Python tools, and conversational context. The baseline repository focuses on retrieval and reranking; this repository additionally compares the baseline and agent on a shared evaluation set.
